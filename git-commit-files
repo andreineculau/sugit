@@ -4,7 +4,7 @@ set -e
 FILES="$(git diff --cached --name-only | tr '\n' ' ')"
 
 [[ -n ${FILES} ]] && {
-  git commit -m "updated ${FILES}" $@
+  git commit -m "updated ${FILES}" "${@}"
 } || {
-  git commit $@
+  git commit "${@}"
 }

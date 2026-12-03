@@ -3,4 +3,4 @@
 # Skip command which is in progress, if any
 # Usage: ${me/git-/git }
 
-git $(git inprogress) --skip ${@}
+git $(git inprogress) --skip "${@}"

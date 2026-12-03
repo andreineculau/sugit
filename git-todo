@@ -3,4 +3,4 @@
 # Edit todo for the command which is in progress, if any
 # Usage: ${me/git-/git }
 
-git $(git inprogress) --edit-todo ${@}
+git $(git inprogress) --edit-todo "${@}"
